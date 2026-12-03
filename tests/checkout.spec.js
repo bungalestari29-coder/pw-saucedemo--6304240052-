@@ -1,4 +1,4 @@
-﻿import { test, expect } from './fixtures.js';
+import { test, expect } from './fixtures.js';
 
 test.describe('Belanja & checkout', () => {
   test('menambah barang ke keranjang dan menyelesaikan pesanan', async ({
@@ -19,6 +19,6 @@ test.describe('Belanja & checkout', () => {
     await checkoutPage.fillInformation('Bunga', 'Lestari', '28711');
     await checkoutPage.finishOrder();
 
-    await expect(checkoutPage.completeHeader).toHaveText('Thank you for your order!');
+    await expect(checkoutPage.completeHeader).toHaveText('Terima kasih!');
   });
 });
